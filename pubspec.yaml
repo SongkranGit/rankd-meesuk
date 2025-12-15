@@ -1,0 +1,88 @@
+name: rankdmeesuk
+version: 2.0.4+17
+publish_to: none
+description: A new Flutter project.
+environment:
+  sdk: '>=3.1.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.4
+  get: ^4.6.6
+  dio: ^5.6.0
+  get_storage: ^2.0.3
+  flutter_screenutil: ^5.9.3
+  loading_overlay: ^0.3.0
+  flutter_spinkit: ^5.1.0
+  logger: ^1.1.0
+  intl: ^0.17.0
+  awesome_dialog: ^3.0.0
+  flutter_native_splash: ^2.4.6
+  font_awesome_flutter: ^9.2.0
+  badges: ^3.0.2
+  image_picker: ^1.1.2
+  flutter_feather_icons: ^2.0.0+1
+  line_icons: ^2.0.1
+  flutter_zoom_drawer: ^3.2.0
+  cached_network_image: ^3.4.1
+  qr_flutter: ^4.1.0
+  carousel_slider: ^5.1.1
+  url_launcher: ^6.3.2
+  flutter_html: ^3.0.0
+  pull_to_refresh: ^2.0.0
+  flutter_svg: ^2.2.0
+  webview_flutter: ^4.13.0
+  flutter_staggered_grid_view: ^0.6.1
+  json_serializable: ^6.3.1
+  dropdown_button2: ^2.3.9
+  mask_text_input_formatter: ^2.4.0
+  flutter_plugin_android_lifecycle: ^2.0.9
+  path_provider_android: ^2.1.2
+  sqflite: ^2.3.2
+  mobile_scanner: ^7.0.1
+  curved_navigation_bar: ^1.0.6
+  google_fonts: ^6.2.1
+  getwidget: ^6.0.0
+  percent_indicator: ^4.2.5
+  device_info_plus: ^11.5.0
+
+dependency_overrides:
+  simple_animations: ^5.0.2
+
+dev_dependencies:
+  flutter_lints: ^1.0.1
+  lints: 1.0.1
+  build_runner: ^2.6.0
+  flutter_gen_runner: ^5.11.0
+  watcher: ^1.1.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/images/2x/
+    - assets/images/3x/
+    - assets/fonts/
+  fonts:
+    - family: Prompt-Thin
+      fonts:
+        - asset: assets/fonts/Prompt-Thin.ttf
+    - family: Prompt-Regular
+      fonts:
+        - asset: assets/fonts/Prompt-Regular.ttf
+    - family: Prompt-Medium
+      fonts:
+        - asset: assets/fonts/Prompt-Medium.ttf
+    - family: Prompt-Bold
+      fonts:
+        - asset: assets/fonts/Prompt-Bold.ttf
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  android: true
+  ios: true
+  web: false
